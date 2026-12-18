@@ -1,0 +1,11 @@
+/*
+!/.gitignore
+!/README.md
+!/launch.cmd
+!/requirements.txt
+!/install.py
+!/manifest.json
+!/run.py
+!/mesh_gate.py
+!/shape-api.json
+!/test_gate.py

@@ -1,0 +1,21 @@
+{
+  "rev": "430a9d09b2416687018c8fe8edced2ad4858a439",
+  "files": {
+    "clip_vision/dino_v3_vit_l.safetensors": [
+      1212559776,
+      "5cb785e458de7c460579082418af81f5c62380c181599344bdc60898c63468ee"
+    ],
+    "diffusion_models/trellis_2_int8_convrot.safetensors": [
+      5253048192,
+      "d01952ad137213f6a868f86b6b877026276f84af5eec23069217475a0bad3a31"
+    ],
+    "vae/trellis_2_shape_vae_bf16.safetensors": [
+      1095844024,
+      "de0cb4949a76c59ee5c091a995a69bcc8c51d5aeda939f0c641a50d2a72341f4"
+    ],
+    "vae/trellis_2_texture_vae_bf16.safetensors": [
+      948461364,
+      "714e5ebf094a610e12a8e3b5175c18a62f37f6ea4218acb6073644456b73ab0e"
+    ]
+  }
+}
